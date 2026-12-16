@@ -14,6 +14,8 @@ jobs:
       - uses: gfazioli/glancecard@v1
         with:
           profile: subrojitroy10
+          repos: |
+            Polynovea/MellowBase
           year: true
           time-zone: Asia/Kolkata
           theme: nebula,nebula-light
