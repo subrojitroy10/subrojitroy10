@@ -48,10 +48,6 @@ I am currently building **Polynovea**, where this thinking is being applied acro
     <source media="(prefers-color-scheme: dark)" srcset="glancecard/year-nebula.svg">
     <img src="glancecard/year-nebula-light.svg" width="880" alt="Subrojit Roy's year in review on GitHub">
   </picture><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="glancecard/profile-nebula.svg">
-    <img src="glancecard/profile-nebula-light.svg" width="880" alt="Subrojit Roy's GitHub activity">
-  </picture><br>
   <sub>Made with <a href="https://github.com/gfazioli/glancecard">glancecard</a> · refreshed daily</sub>
 </p>
 
