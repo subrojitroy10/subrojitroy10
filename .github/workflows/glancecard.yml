@@ -16,3 +16,4 @@ jobs:
           profile: subrojitroy10
           year: true
           time-zone: Asia/Kolkata
+          theme: midnight,aurora,nebula,hyperspace,bridge,upside-down,phosphor-green,workbench
